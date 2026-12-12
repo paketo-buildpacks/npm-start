@@ -1,6 +1,6 @@
 const http = require('http');
 const leftpad = require('leftpad');
-const { syncBuiltinESMExports } = require('module');
+const { syncBuiltinESMExports } = require('node:module');
 
 const port = process.env.PORT || 8080;
 
