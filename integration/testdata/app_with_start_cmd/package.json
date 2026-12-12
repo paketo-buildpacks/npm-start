@@ -5,7 +5,7 @@
   },
   "description": "some app",
   "engines": {
-    "node": "~24"
+    "node": "~26"
   },
   "license": "",
   "name": "simple_app",
