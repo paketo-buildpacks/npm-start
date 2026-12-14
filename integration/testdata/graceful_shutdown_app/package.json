@@ -5,7 +5,7 @@
   },
   "description": "some graceful app",
   "engines": {
-    "node": "~24"
+    "node": "~26"
   },
   "license": "",
   "name": "graceful_shutdown_app",

@@ -1,4 +1,4 @@
-const http = require('http');
+const http = require('node:http');
 const leftpad = require('leftpad');
 
 const port = process.env.PORT || 8080;
